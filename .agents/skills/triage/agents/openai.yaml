@@ -1,0 +1,12 @@
+interface:
+  display_name: Triage
+  short_description: Move issues through triage roles
+  default_prompt: Use $triage to turn incoming issues into verified agent-ready work
+    or a clear human decision.
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

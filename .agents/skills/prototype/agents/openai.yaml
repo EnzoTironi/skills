@@ -1,0 +1,12 @@
+interface:
+  display_name: Prototype
+  short_description: Prototype to answer a design question
+  default_prompt: Use $prototype to build a throwaway experiment that answers this
+    design question.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

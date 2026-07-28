@@ -1,0 +1,12 @@
+interface:
+  display_name: Design an Interface
+  short_description: Explore alternative module interfaces
+  default_prompt: Use $design-an-interface to compare several radically different
+    interfaces for this module.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

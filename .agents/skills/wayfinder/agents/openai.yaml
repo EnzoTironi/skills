@@ -1,0 +1,12 @@
+interface:
+  display_name: Wayfinder
+  short_description: Map a large effort as decision tickets
+  default_prompt: Use $wayfinder to map this large uncertain effort into decision
+    tickets before implementation.
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

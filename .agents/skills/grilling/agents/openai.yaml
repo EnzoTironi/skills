@@ -1,0 +1,12 @@
+interface:
+  display_name: Grilling
+  short_description: Stress-test thinking one question at a time
+  default_prompt: Use $grilling to interview me one question at a time until this
+    decision is fully specified.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

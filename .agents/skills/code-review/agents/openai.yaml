@@ -1,0 +1,12 @@
+interface:
+  display_name: Code Review
+  short_description: Review a diff on standards and spec
+  default_prompt: Use $code-review to review this diff independently against repository
+    standards and its specification.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

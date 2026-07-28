@@ -1,0 +1,12 @@
+interface:
+  display_name: Zoen Product Engineering
+  short_description: Run Zoen delivery with XP discipline
+  default_prompt: Use $zoen-product-engineering to take this Zoen product change from
+    discovery through safe production delivery.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

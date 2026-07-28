@@ -1,0 +1,12 @@
+interface:
+  display_name: Domain Modeling
+  short_description: Build and sharpen a domain model
+  default_prompt: Use $domain-modeling to sharpen the domain language and record only
+    durable architectural decisions.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

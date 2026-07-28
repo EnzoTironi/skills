@@ -1,0 +1,12 @@
+interface:
+  display_name: Setup Pre-Commit
+  short_description: Add pre-commit quality checks
+  default_prompt: Use $setup-pre-commit to add fast formatting typecheck and test
+    feedback before commits.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

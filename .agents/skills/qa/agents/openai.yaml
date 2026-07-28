@@ -1,0 +1,12 @@
+interface:
+  display_name: QA
+  short_description: Conversational QA that files issues
+  default_prompt: Use $qa to capture this conversational testing session as well-formed
+    GitHub issues.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

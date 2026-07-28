@@ -1,0 +1,12 @@
+interface:
+  display_name: Implement
+  short_description: Build work from a spec or tickets
+  default_prompt: Use $implement to deliver this ticket test-first and review it against
+    standards and specification.
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

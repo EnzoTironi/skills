@@ -1,0 +1,12 @@
+interface:
+  display_name: Diagnosing Bugs
+  short_description: Diagnose hard bugs and regressions
+  default_prompt: Use $diagnosing-bugs to reproduce and isolate this failure before
+    fixing it with a regression test.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

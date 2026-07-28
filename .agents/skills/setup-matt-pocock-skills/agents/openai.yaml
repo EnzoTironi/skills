@@ -1,0 +1,12 @@
+interface:
+  display_name: Setup Matt Pocock Skills
+  short_description: Configure a repo for the skills
+  default_prompt: Use $setup-matt-pocock-skills to configure this repository for the
+    curated Zoen engineering workflow.
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

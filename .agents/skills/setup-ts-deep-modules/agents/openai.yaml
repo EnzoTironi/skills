@@ -1,0 +1,12 @@
+interface:
+  display_name: Setup TS Deep Modules
+  short_description: Enforce deep TypeScript modules
+  default_prompt: Use $setup-ts-deep-modules to enforce deep TypeScript package interfaces
+    at real module seams.
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

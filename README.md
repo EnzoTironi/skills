@@ -6,6 +6,7 @@ This repository contains:
 
 - 23 adapted skills from [mattpocock/skills](https://github.com/mattpocock/skills);
 - `zoen-product-engineering`, the integrating skill for Zoen's ontology-first architecture and delivery doctrine;
+- `builder-ethos`, the Zoen XP rewrite of the three AI-era build gates (boil the lake, search before building, user sovereignty);
 - the complete Extreme Programming system used by that skill: 5 values, 14 principles, 13 primary practices, 11 corollary practices, and the useful first-edition vocabulary.
 
 ## Install
@@ -26,7 +27,7 @@ Install only the Zoen core globally:
 
 ```bash
 npx skills add EnzoTironi/skills \
-  --skill zoen-product-engineering setup-matt-pocock-skills tdd code-review \
+  --skill zoen-product-engineering builder-ethos setup-matt-pocock-skills tdd code-review \
   --global --yes
 ```
 
@@ -60,7 +61,7 @@ For a new Zoen codebase:
 | Domain and architecture | `domain-modeling`, `codebase-design`, `design-an-interface`, `improve-codebase-architecture`, `setup-ts-deep-modules` |
 | Specification and delivery | `to-spec`, `to-tickets`, `implement`, `tdd`, `setup-pre-commit` |
 | Quality and operations | `diagnosing-bugs`, `code-review`, `resolving-merge-conflicts`, `triage`, `qa`, `handoff` |
-| Skill system | `setup-matt-pocock-skills`, `writing-great-skills`, `zoen-product-engineering` |
+| Skill system | `setup-matt-pocock-skills`, `writing-great-skills`, `zoen-product-engineering`, `builder-ethos` |
 
 ## Repository layout
 

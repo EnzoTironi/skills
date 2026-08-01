@@ -13,6 +13,8 @@ Read [references/zoen-doctrine.md](references/zoen-doctrine.md) at the start of 
 
 Read [references/extreme-programming.md](references/extreme-programming.md) when planning a delivery, choosing practices, implementing, reviewing, releasing, or changing the engineering process.
 
+Load `$builder-ethos` (or read `builder-ethos/SKILL.md`) at the start of every build, review, scope, or multi-model recommendation turn. Boil lakes, search before building, keep the user sovereign. Manual SDLC must load it the same way.
+
 Treat repository `AGENTS.md`, `CONTEXT.md`, `CONTEXT-MAP.md`, ADRs, specifications, and current code as newer sources of truth. Surface conflicts instead of silently overriding them.
 
 ## Non-negotiables

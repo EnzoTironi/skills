@@ -1,0 +1,12 @@
+interface:
+  display_name: Zoen Builder Ethos
+  short_description: XP-aligned completeness, search, and sovereignty gates
+  default_prompt: Use $builder-ethos as preamble — boil lakes, search before
+    building, keep the user sovereign on direction.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

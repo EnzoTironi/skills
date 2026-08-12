@@ -1,0 +1,12 @@
+interface:
+  display_name: Ontology Design
+  short_description: Palantir-style ontology best practices and anti-patterns
+  default_prompt: Use $ontology-design to design or review object types, properties,
+    links, interfaces, and actions against Foundry ontology best practices and anti-patterns.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: false

@@ -7,6 +7,7 @@ This repository contains:
 - 23 adapted skills from [mattpocock/skills](https://github.com/mattpocock/skills);
 - `zoen-product-engineering`, the integrating skill for Zoen's ontology-first architecture and delivery doctrine;
 - `builder-ethos`, the Zoen XP rewrite of the three AI-era build gates (boil the lake, search before building, user sovereignty);
+- `ontology-design`, Palantir Foundry ontology best practices, structural guidance, and anti-patterns for designing and reviewing object models;
 - the complete Extreme Programming system used by that skill: 5 values, 14 principles, 13 primary practices, 11 corollary practices, and the useful first-edition vocabulary.
 
 ## Install
@@ -58,14 +59,14 @@ For a new Zoen codebase:
 | Area | Skills |
 | --- | --- |
 | Discovery and decisions | `grill-with-docs`, `grilling`, `wayfinder`, `prototype`, `research` |
-| Domain and architecture | `domain-modeling`, `codebase-design`, `design-an-interface`, `improve-codebase-architecture`, `setup-ts-deep-modules` |
+| Domain and architecture | `domain-modeling`, `ontology-design`, `codebase-design`, `design-an-interface`, `improve-codebase-architecture`, `setup-ts-deep-modules` |
 | Specification and delivery | `to-spec`, `to-tickets`, `implement`, `tdd`, `setup-pre-commit` |
 | Quality and operations | `diagnosing-bugs`, `code-review`, `resolving-merge-conflicts`, `triage`, `qa`, `handoff` |
 | Skill system | `setup-matt-pocock-skills`, `writing-great-skills`, `zoen-product-engineering`, `builder-ethos` |
 
 ## Repository layout
 
-Skills live at `.agents/skills/<skill-name>/`. Each directory contains a `SKILL.md`, its Codex interface metadata, and any references, scripts, or templates it needs.
+Skills live at `.agents/skills/<skill-name>/`. Each directory contains a `SKILL.md`, its Codex interface metadata (`agents/openai.yaml`), and any references, scripts, or templates it needs. Cursor-style `disable-model-invocation` in skill frontmatter is allowed for user-invoked skills.
 
 Run the repository validator after editing:
 

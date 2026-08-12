@@ -13,7 +13,7 @@ SKILLS_ROOT = ROOT / ".agents" / "skills"
 SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 FRONTMATTER_KEY = re.compile(r"^([A-Za-z0-9_-]+):")
 MARKDOWN_LINK = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
-ALLOWED_FRONTMATTER_KEYS = {"name", "description"}
+ALLOWED_FRONTMATTER_KEYS = {"name", "description", "disable-model-invocation"}
 SKILL_RESOURCE_PREFIXES = ("agents/", "assets/", "references/", "scripts/")
 
 

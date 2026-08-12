@@ -39,6 +39,7 @@ Treat repository `AGENTS.md`, `CONTEXT.md`, `CONTEXT-MAP.md`, ADRs, specificatio
 | Behavior or state cannot be settled on paper | `$prototype` logic branch |
 | Interface or experience must be seen | `$prototype` UI branch |
 | Domain language or durable decision is unclear | `$domain-modeling` |
+| Ontology object/link/action shape or anti-pattern review | `$ontology-design` |
 | Module seam or interface is unclear | `$codebase-design` → `$design-an-interface` |
 | Architecture health review | `$improve-codebase-architecture` |
 | Settled conversation must become buildable | `$to-spec` → `$to-tickets` |
